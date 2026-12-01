@@ -38,3 +38,5 @@ DOMAIN,yo.baidu.com,DIRECT
 DOMAIN-SUFFIX,bdstatic.com,DIRECT
 # 围观
 DOMAIN-SUFFIX,9ddm.Com,DIRECT
+# 半塘直播
+IP-CIDR,103.44.236.131,no-resolve
