@@ -40,3 +40,5 @@ DOMAIN-SUFFIX,bdstatic.com,DIRECT
 DOMAIN-SUFFIX,9ddm.Com,DIRECT
 # 半塘直播
 IP-CIDR,103.44.236.131,no-resolve
+#AniCh 番剧
+DOMAIN,v1.adkwai.com,DIRECT
