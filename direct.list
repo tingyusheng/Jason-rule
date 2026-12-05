@@ -42,3 +42,7 @@ DOMAIN-SUFFIX,9ddm.Com,DIRECT
 IP-CIDR,103.44.236.131,no-resolve
 #AniCh 番剧
 DOMAIN,v1.adkwai.com,DIRECT
+#蜜桃到赤果封面
+DOMAIN,honeypeach.cc,DIRECT
+#黄豆短剧
+DOMAIN,d1m7fg3zu1dkzb.cloudfront.net,DIRECT
