@@ -12,3 +12,48 @@ DOMAIN-SUFFIX,ecto1.ai,美国组
 DOMAIN,ep7.facebook.com,美国组
 DOMAIN-SUFFIX,agent.meta.ai,美国组
 DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,metaaiusercontent.com,美国组
+DOMAIN,hatch.ecto1.ai
+DOMAIN,hatch.club
+DOMAIN,node.hatch.one
+# Meta OHTTP 配置与中继（Fastly 边缘）
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com,PROXY
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,PROXY
+# 语音听写 WebSocket
+DOMAIN,shortwave.facebook.com,PROXY
+# VM 边缘入口（社区实测配置收录）
+DOMAIN,edge-metaclaw.c10r.facebook.com,PROXY
+DOMAIN,edge-metaclaw-http.c10r.facebook.com,PROXY
+DOMAIN,ep7.facebook.com,PROXY
+# 二、Meta 登录鉴权域（精确域名）
+# 登录、重登、年龄验证时与核心域走同一出口；不影响 facebook.com 主站其它流量。
+# 若日常 Facebook/Instagram 固定走另一地区且出现冲突，可整段注释，
+# 改为仅在登录时临时切全局代理完成登录。
+# ============================================================
+DOMAIN,auth.meta.com,PROXY
+DOMAIN,accounts.meta.com,PROXY
+DOMAIN,accountscenter.meta.com,PROXY
+DOMAIN,gateway.accountscenter.meta.com,PROXY
+DOMAIN,meta.graph.meta.com,PROXY
+DOMAIN,ar.graph.meta.com,PROXY
+DOMAIN,graph.facebook.com,PROXY
+DOMAIN,b-graph.facebook.com,PROXY
+DOMAIN,connect.facebook.net,PROXY
+# ============================================================
+# 三、可选区（默认注释，按需逐条开启）
+# 开启后对应 Meta 产品与 Muse 走同一节点（连坐），登录态与静态资源出口完全一致，
+# 代价是 Facebook/Instagram/Quest 也被绑到同一节点。
+# 图片加载异常或登录反复跳地区时再考虑开启。
+# ============================================================
+# DOMAIN,www.facebook.com,PROXY
+# DOMAIN-SUFFIX,facebook.com,PROXY
+# DOMAIN-SUFFIX,fbcdn.net,PROXY
+# DOMAIN,fbcdn-a.akamaihd.net,PROXY
+# DOMAIN-SUFFIX,meta.com,PROXY
+# DOMAIN-SUFFIX,atmeta.com,PROXY
+# DOMAIN-SUFFIX,llama.com,PROXY
+# DOMAIN-SUFFIX,llamameta.net,PROXY
+# DOMAIN-SUFFIX,instagram.com,PROXY
+# DOMAIN-SUFFIX,ecto1.ai,PROXY
+# 网页订阅付款（连坐全网 Stripe，日常不建议开；仅付款时临时开启或切全局代理）
+# DOMAIN-SUFFIX,stripe.com,PROXY
