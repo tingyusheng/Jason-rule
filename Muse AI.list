@@ -1,44 +1,44 @@
-DOMAIN-SUFFIX,muse.ai,美国组
-DOMAIN-SUFFIX,meta.ai,美国组
-DOMAIN-SUFFIX,auth.meta.com,美国组
-DOMAIN-SUFFIX,meta.com,美国组
-DOMAIN-SUFFIX,facebook.com,美国组
-DOMAIN-SUFFIX,facebook.net,美国组
-DOMAIN-SUFFIX,fb.com,美国组
-DOMAIN-SUFFIX,fbcdn.net,美国组
-DOMAIN-SUFFIX,museai.com,美国组
-DOMAIN-SUFFIX,metaaivm.com,美国组
-DOMAIN-SUFFIX,ecto1.ai,美国组
-DOMAIN,ep7.facebook.com,美国组
-DOMAIN-SUFFIX,agent.meta.ai,美国组
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,auth.meta.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN,ep7.facebook.com
+DOMAIN-SUFFIX,agent.meta.ai
 DOMAIN-SUFFIX,cdninstagram.com
-DOMAIN-SUFFIX,metaaiusercontent.com,美国组
+DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN,hatch.ecto1.ai
 DOMAIN,hatch.club
 DOMAIN,node.hatch.one
 # Meta OHTTP 配置与中继（Fastly 边缘）
-DOMAIN,meta-ohttp-config-prod.fastly-edge.com,PROXY
-DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,PROXY
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 # 语音听写 WebSocket
-DOMAIN,shortwave.facebook.com,PROXY
+DOMAIN,shortwave.facebook.com
 # VM 边缘入口（社区实测配置收录）
-DOMAIN,edge-metaclaw.c10r.facebook.com,PROXY
-DOMAIN,edge-metaclaw-http.c10r.facebook.com,PROXY
-DOMAIN,ep7.facebook.com,PROXY
+DOMAIN,edge-metaclaw.c10r.facebook.com
+DOMAIN,edge-metaclaw-http.c10r.facebook.com
+DOMAIN,ep7.facebook.com
 # 二、Meta 登录鉴权域（精确域名）
 # 登录、重登、年龄验证时与核心域走同一出口；不影响 facebook.com 主站其它流量。
 # 若日常 Facebook/Instagram 固定走另一地区且出现冲突，可整段注释，
 # 改为仅在登录时临时切全局代理完成登录。
 # ============================================================
-DOMAIN,auth.meta.com,PROXY
-DOMAIN,accounts.meta.com,PROXY
-DOMAIN,accountscenter.meta.com,PROXY
-DOMAIN,gateway.accountscenter.meta.com,PROXY
-DOMAIN,meta.graph.meta.com,PROXY
-DOMAIN,ar.graph.meta.com,PROXY
-DOMAIN,graph.facebook.com,PROXY
-DOMAIN,b-graph.facebook.com,PROXY
-DOMAIN,connect.facebook.net,PROXY
+DOMAIN,auth.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,gateway.accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,connect.facebook.net
 # ============================================================
 # 三、可选区（默认注释，按需逐条开启）
 # 开启后对应 Meta 产品与 Muse 走同一节点（连坐），登录态与静态资源出口完全一致，
